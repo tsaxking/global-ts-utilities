@@ -1,6 +1,6 @@
 {
   "name": "ts-utils",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "A utility library",
   "scripts": {
     "build": "tsc && tsc -p tsconfig.commonjs.json && node ./scripts/post-build.js",
@@ -21,66 +21,6 @@
     ".": {
       "import": "./lib/esm/index.js",
       "require": "./lib/cjs/index.js"
-    },
-    "./check": {
-      "import": "./lib/esm/check.js",
-      "require": "./lib/cjs/check.js"
-    },
-    "./clock": {
-      "import": "./lib/esm/clock.js",
-      "require": "./lib/cjs/clock.js"
-    },
-    "./event-emitter": {
-      "import": "./lib/esm/event-emitter.js",
-      "require": "./lib/cjs/event-emitter.js"
-    },
-    "./loop": {
-      "import": "./lib/esm/loop.js",
-      "require": "./lib/cjs/loop.js"
-    },
-    "./match": {
-      "import": "./lib/esm/match.js",
-      "require": "./lib/cjs/match.js"
-    },
-    "./math": {
-      "import": "./lib/esm/math.js",
-      "require": "./lib/cjs/math.js"
-    },
-    "./sleep": {
-      "import": "./lib/esm/sleep.js",
-      "require": "./lib/cjs/sleep.js"
-    },
-    "./statestack": {
-      "import": "./lib/esm/statestack.js",
-      "require": "./lib/cjs/statestack.js"
-    },
-    "./status": {
-      "import": "./lib/esm/status.js",
-      "require": "./lib/cjs/status.js"
-    },
-    "./stream": {
-      "import": "./lib/esm/stream.js",
-      "require": "./lib/cjs/stream.js"
-    },
-    "./text": {
-      "import": "./lib/esm/text.js",
-      "require": "./lib/cjs/text.js"
-    },
-    "./map": {
-      "import": "./lib/esm/map.js",
-      "require": "./lib/cjs/map.js"
-    },
-    "./batch": {
-      "import": "./lib/esm/batch.js",
-      "require": "./lib/cjs/batch.js"
-    },
-    "./queue": {
-      "import": "./lib/esm/queue.js",
-      "require": "./lib/cjs/queue.js"
-    },
-    "./types": {
-      "import": "./lib/esm/types/index.js",
-      "require": "./lib/cjs/types/index.js"
     }
   }
 }

@@ -22,7 +22,7 @@ export const debounce = <T extends (...args: unknown[]) => unknown | Promise<unk
 	func: T,
 	delay: number
 ) => {
-	let timeoutId: NodeJS.Timeout;
+	let timeoutId: ReturnType<typeof setTimeout> | undefined;
 	return ((...args: unknown[]) => {
 		if (timeoutId) {
 			clearTimeout(timeoutId);
