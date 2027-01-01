@@ -1,6 +1,6 @@
 {
   "name": "ts-utils",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "A utility library",
   "scripts": {
     "build": "tsc && tsc -p tsconfig.commonjs.json && node ./scripts/post-build.js",

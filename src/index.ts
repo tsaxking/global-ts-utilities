@@ -18,17 +18,16 @@ export * from './text.js';
  * @param delay Delay in milliseconds
  * @returns Debounced function
  */
-export const debounce = <T extends (...args: unknown[]) => unknown | Promise<unknown>>(
-	func: T,
-	delay: number
-) => {
-	let timeoutId: ReturnType<typeof setTimeout> | undefined;
-	return ((...args: unknown[]) => {
-		if (timeoutId) {
-			clearTimeout(timeoutId);
-		}
-		timeoutId = setTimeout(() => {
-			func(...args);
-		}, delay);
-	}) as T;
+export const debounce = <F extends (...args: any[]) => void>(func: F, wait: number) => {
+	let timeout: ReturnType<typeof setTimeout> | null = null;
+	return (...args: Parameters<F>) => {
+		if (timeout) clearTimeout(timeout);
+		timeout = setTimeout(() => {
+			try {
+				func(...args);
+			} catch (error) {
+				console.error('Debounced function error', error);
+			}
+		}, wait);
+	};
 };
